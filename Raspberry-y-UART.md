@@ -23,7 +23,7 @@ De la misma manera hay que recordar que el serial se puede trabajar a diferentes
 
 Con lo establecido anteriormente, lo primero que se hizo fue programar el Arduino esto con ayuda del IDE Arduino, lo único que se desea que haga el programa es iniciar el serial y mandar 7 mensajes, habiendo dicho lo anterior, a continuación se muestra la propuesta de código:
 
-[nOMBRE](https://github.com/AbrahamOrtiz1229/TE2003B.501/commit/1ae86f37b3ce46f8cce2452c8121e37c28dcad8a).
+[Código para imprimir 7 mensajes en serial.](https://github.com/AbrahamOrtiz1229/TE2003B.501/commit/1ae86f37b3ce46f8cce2452c8121e37c28dcad8a).
  
 # Resultados.
 
