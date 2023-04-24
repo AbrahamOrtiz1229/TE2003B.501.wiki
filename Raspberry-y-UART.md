@@ -27,8 +27,7 @@ Con lo establecido anteriormente, lo primero que se hizo fue programar el Arduin
 
 Después de haber programado el Arduino lo que se tiene que hacer es conectar a la Raspberry y leer desde serial en los mismos baudios, después de un análisis se propuso el siguiente código para realizar dicha tarea.
 
-PONEEEEEER EL CÓDIGO
-
+[Código para leer serial y poner en terminal.](https://github.com/AbrahamOrtiz1229/TE2003B.501/blob/main/lecturaTerminal.py).
  
 # Resultados.
 
