@@ -9,6 +9,15 @@ _Figura 1. Conexiones entre los diferentes sistemas, sensores y periféricos_
 
 ## RESULTADOS
 ## CONCLUSIÓN
-Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos combinados al ambito digital donde la comunicación MQTT, UART2 e I2C para establecer comunicación entre microcontroladores y actuadores
+Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos combinados al ámbito digital donde la comunicación MQTT, UART2 e I2C para establecer comunicación entre microcontroladores y actuadores.
+El uso de la librería de FreeRTOS y sus estructuras tales como tareas y queues para el manejo de las diferentes funciones relacionadas con el manejo y detección de sensores, permite un funcionamiento más pulido sin caer
 
-En el ámbito digital, he trabajado con tecnologías como MQTT y UART2 para establecer la comunicación entre los diferentes dispositivos. Además, he utilizado bases de datos y he implementado códigos específicos para cada uno de los microcontroladores involucrados. Esta experiencia me ha permitido mejorar mis habilidades en programación y en el manejo de interfaces y bases de datos.
+
+
+
+
+Además, el uso de Firebase ha sido fundamental para la transmisión de datos y la sincronización entre el ESP32 y Raspberry Pi 4, lo que me ha dado una visión más profunda sobre el uso de servicios en la nube en aplicaciones IoT.
+
+También he adquirido conocimientos en el manejo de la reproducción de música y control mediante una interfaz diseñada para Raspberry Pi 4, que incluye botones para reproducir, pausar, continuar y detener la música. Además, he implementado la visualización de información sobre la canción actual en una pantalla OLED de 126x64 píxeles.
+
+En resumen, este proyecto me ha permitido ampliar mis conocimientos en el desarrollo físico y digital, y me ha brindado experiencia práctica en el manejo de componentes, protocolos de comunicación, servicios en la nube y la creación de interfaces interactivas. Estos aprendizajes me han preparado para abordar proyectos más complejos en el campo de la robótica y la IoT.
