@@ -1,3 +1,4 @@
+# **EVIDENCIA. Desarrollo de un sistema embebido de infoentretenimiento**
 # INTRODUCCIÓN
 El siguiente repositorio contempla el desarrollo a nivel físico (mBot Mega, sensores, teclados y ESP32) y digital (interfaces, bases de datos y códigos para los microcontroladores Arduino MEGA 2560, ESP32 y Raspberry Pi 4), destinados al manejo de motores y de movimiento del mBot a través de la transmisión por MQTT y UART2 (Firebase y ESP32 en conjunto) con ayuda de una interfaz diseñada para Raspberry Pi 4 (Raspberry y Firebase), encargada también de la reproducción y control de la música (Interfaz con botones Play, Pause, Unpause y Stop) transmitiendo la información de la canción actual a una pantalla OLED 126x64 píxeles (Nombre de la canción, Artista y Álbum).
 
