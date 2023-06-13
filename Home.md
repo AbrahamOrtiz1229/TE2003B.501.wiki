@@ -21,3 +21,6 @@ Lo anterior, refuerza lo adquirido en las materias previas a esta y le da nuevas
 Adicionalmente, hemos comprendido mejor los protocolos de comunicación y la importancia para comunicarse entre diferentes microcontroladores y periféricos, al igual la creación de interfaces haciendo uso de Python fue algo que resulto interesante.
 
 En resumen, este proyecto nos ha permitido ampliar nuestros conocimientos en el desarrollo físico y digital, brindándonos experiencia práctica en el manejo de componentes, protocolos de comunicación, servicios en la nube y la creación de interfaces interactivas.
+
+![Lateral_mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/0b6cc011-753f-4b8e-8fa3-5e851c83e97c)
+_Figura X. Vista lateral del mBot con sus componentes (Power bank, ESP32, display)_
