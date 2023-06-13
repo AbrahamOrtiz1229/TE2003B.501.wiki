@@ -1,5 +1,6 @@
 # INTRODUCCIÓN
-El siguiente repositorio contempla el desarrollo a nivel físico (mBot Mega, sensores, teclados y ESP32) y digital (interfaces, bases de datos y códigos para los microcontroladores Arduino MEGA 2560, ESP32 y Raspberry Pi 4), destinados al manejo de motores y de movimiento del mBot a través de la transmisión por mqtt (Firebase y ESP32 en conjunto)
+El siguiente repositorio contempla el desarrollo a nivel físico (mBot Mega, sensores, teclados y ESP32) y digital (interfaces, bases de datos y códigos para los microcontroladores Arduino MEGA 2560, ESP32 y Raspberry Pi 4), destinados al manejo de motores y de movimiento del mBot a través de la transmisión por MQTT y UART2 (Firebase y ESP32 en conjunto) con ayuda de una interfaz diseñada para Raspberry Pi 4 (Raspberry y Firebase), encargada también de la reproducción y control de la música (Interfaz con botones Play, Pause, Unpause y Stop) transmitiendo la información de la canción actual a una pantalla OLED 126x64 pixeles (Nombre de la canción, Artista y Album).
+
 ![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/65e4684c-88ea-4de6-bf2e-8c5db3c91618)
 
 # DESARROLLO
