@@ -9,3 +9,4 @@ _Figura 1. Conexiones entre los diferentes sistemas, sensores y periféricos_
 
 # RESULTADOS
 # CONCLUSIÓN
+Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos.
