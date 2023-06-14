@@ -25,6 +25,8 @@ _Figura . Diferentes vistas del mBot_
 
 ### Movimiento del robot por FreeRTOS y mBot
 **Código desarrollado**
+![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/5c8f31ac-8332-4ccd-bc8e-23c7f75f4190)
+
 
 Puedes acceder al código completo del mBot Mega descargarlo junto a los elementos necesarios para su funcionamiento (carpeta src) dando clic al siguiente hipervínculo: [FreeRTOS y mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/FreRTOSBOT).
 
