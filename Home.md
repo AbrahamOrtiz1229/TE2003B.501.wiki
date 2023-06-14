@@ -55,6 +55,9 @@ _Código diseñado_
 
 _Ventana, Acceso directo de la interfaz diseñada_
 
+![control_del_robot](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/32e75e47-fafa-4e01-b150-64a7aef35976)
+
+
 Puedes acceder al código completo del entorno diseñado para la Raspberry y descargarlo junto a los elementos necesarios para su funcionamiento, dando clic al siguiente hipervínculo: 
 
 **Demostración de funcionamiento**
