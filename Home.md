@@ -5,9 +5,13 @@ El siguiente repositorio contempla el desarrollo a nivel físico (mBot Mega, sen
 ![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/65e4684c-88ea-4de6-bf2e-8c5db3c91618)
 _Figura 1. Conexiones entre los diferentes sistemas, sensores y periféricos_
 
+A todo lo anterior se le agrega la necesidad de trabajar en diferentes entornos y, con ello, el uso de diferentes lenguajes de programación tal como Phyton (para la Raspberry), C (para el control de motores del Atmega 2560) y algunos elementos de Arduino (para el ESP32).
+
 ## DESARROLLO
 
 ## RESULTADOS
+Contemplando lo anterior en el desarrollo particular para cada uno de los microcontroladores, con las necesidades de librerías y/o entornos de desarrollo, incluyendo sus periféricos, los resultados a los que llegamos con el fin de cumplir con los requisitos de este dispositivo interconectado entre microcontroladores son:
+
 ## CONCLUSIÓN
 Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos combinados al ámbito digital donde la comunicación MQTT, UART2 e I2C para establecer comunicación entre microcontroladores y actuadores.
 El uso de la librería de FreeRTOS y sus estructuras, tales como tareas y queues para el manejo de las diferentes funciones relacionadas con el manejo y detección de sensores, permite un funcionamiento más pulido, dándole a cada una de ellas un tiempo de lectura que les permite ser consideradas sin que sus valores se pierdan, además, esto permite un mejor manejo de las funciones y/o características propias del dispositivo controlado a distancia.
