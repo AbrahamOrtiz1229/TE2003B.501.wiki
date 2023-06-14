@@ -12,11 +12,25 @@ A todo lo anterior se le agrega la necesidad de trabajar en diferentes entornos 
 ## RESULTADOS
 Contemplando lo anterior en el desarrollo particular para cada uno de los microcontroladores (entendiendo que cada uno de ellos contempla funciones particulares y únicas del sistema, pero que, en conjunto, permiten, a través de la comunicación mediante UART2 y MQTT, funcionar como un solo elemento), con las necesidades de librerías (_FreeRTOS, Pyrebase, eyed3, PyQt5, pygame, adafruit_ssd1306, PIL, busio, serial, etc._) y/o entornos de desarrollo (_AVR, Arduino_), incluyendo sus periféricos (Pantalla OLED, sensores de proximidad, sensores de choque y un teclado matricial), los resultados a los que llegamos con el fin de cumplir con los requisitos de este dispositivo interconectado entre microcontroladores son:
 
+### Ensamblado físico del mBot Mega
+
 ### Movimiento del robot por FreeRTOS y mBOT
 **Código desarrollado**
-Puedes acceder al código completo del mBot Mega descargarlo junto a los elementos necesarios para su funcionamiento (carpeta src) dando clic al siguiente hipervículo: [FreeRTOS y mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/FreRTOSBOT).
+Puedes acceder al código completo del mBot Mega descargarlo junto a los elementos necesarios para su funcionamiento (carpeta src) dando clic al siguiente hipervínculo: [FreeRTOS y mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/FreRTOSBOT).
+
+**Demostración de funcionamiento**
+
 ### Recepción y transmisión de datos por Firebase y ESP32
+**Código desarrollado**
+Puedes acceder al código completo del ESP32 con Firebase y descargarlo dando clic al siguiente hipervínculo: [ESP32 y Firebase](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/c%C3%B3digoEsp32)
+
+**Demostración de funcionamiento**
+
 ### Reproducción y control del mBot mediante Raspberry 
+**Código desarrollado**
+Puedes acceder al código completo del entorno diseñado para la Raspberry y descargarlo junto a los elementos necesarios para su funcionamiento, dando clic al siguiente hipervínculo: 
+
+**Demostración de funcionamiento**
 
 ## CONCLUSIÓN
 Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos combinados al ámbito digital donde la comunicación MQTT, UART2 e I2C para establecer comunicación entre microcontroladores y actuadores.
