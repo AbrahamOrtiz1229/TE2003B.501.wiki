@@ -8,6 +8,11 @@ _Figura 1. Conexiones entre los diferentes sistemas, sensores y periféricos_
 A todo lo anterior se le agrega la necesidad de trabajar en diferentes entornos y, con ello, el uso de diferentes lenguajes de programación tal como Phyton (para la Raspberry), C (para el control de motores del Atmega 2560) y algunos elementos de Arduino (para el ESP32).
 
 ## DESARROLLO
+Partiendo de los requerimientos señalados para esta actividad, a continuación, se redactan los elementos que fueron necesarios para desarrollar el funcionamiento de cada microcontrolador con sus funciones específicas, incluyendo conceptos, necesidades específicas de cada entorno y particularidades presentadas durante su realización, cada una de ellas se aborda por separado para su entendimiento, aunque, en un todo, todas trabajan en conjunto.
+
+### mBot Mega: Desarrollo
+### ESP32: Desarrollo
+### Raspberry Pi 4: Desarrollo
 
 ## RESULTADOS
 Contemplando lo anterior en el desarrollo particular para cada uno de los microcontroladores (entendiendo que cada uno de ellos contempla funciones particulares y únicas del sistema, pero que, en conjunto, permiten, a través de la comunicación mediante UART2 y MQTT, funcionar como un solo elemento), con las necesidades de librerías (_FreeRTOS, Pyrebase, eyed3, PyQt5, pygame, adafruit_ssd1306, PIL, busio, serial, etc._) y/o entornos de desarrollo (_AVR, Arduino_), incluyendo sus periféricos (Pantalla OLED, sensores de proximidad, sensores de choque y un teclado matricial), los resultados a los que llegamos con el fin de cumplir con los requisitos de este dispositivo interconectado entre microcontroladores son:
@@ -15,7 +20,7 @@ Contemplando lo anterior en el desarrollo particular para cada uno de los microc
 ### Ensamblado físico del mBot Mega
 A continuación, se muestran algunas fotografías del ensamblado final de componentes que el mBot Mega tuvo que disponer para funcionar adecuadamente, ejecutando así lo solicitado para la actividad, más detalles de las conexiones de GPIO entre microcontroladores y actuadores se relataron previamente en la sección de desarrollo.
 
-### Movimiento del robot por FreeRTOS y mBOT
+### Movimiento del robot por FreeRTOS y mBot
 **Código desarrollado**
 Puedes acceder al código completo del mBot Mega descargarlo junto a los elementos necesarios para su funcionamiento (carpeta src) dando clic al siguiente hipervínculo: [FreeRTOS y mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/FreRTOSBOT).
 
