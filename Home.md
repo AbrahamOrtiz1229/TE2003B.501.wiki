@@ -20,6 +20,9 @@ Contemplando lo anterior en el desarrollo particular para cada uno de los microc
 ### Ensamblado físico del mBot Mega
 A continuación, se muestran algunas fotografías del ensamblado final de componentes que el mBot Mega tuvo que disponer para funcionar adecuadamente, ejecutando así lo solicitado para la actividad, más detalles de las conexiones de GPIO entre microcontroladores y actuadores se relataron previamente en la sección de desarrollo.
 
+![mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/154a7449-fc48-4d55-94bc-fb9a69a4432a)
+_Figura . Diferentes vistas del mBOt_
+
 ### Movimiento del robot por FreeRTOS y mBot
 **Código desarrollado**
 
