@@ -13,6 +13,7 @@ A todo lo anterior se le agrega la necesidad de trabajar en diferentes entornos 
 Contemplando lo anterior en el desarrollo particular para cada uno de los microcontroladores (entendiendo que cada uno de ellos contempla funciones particulares y únicas del sistema, pero que, en conjunto, permiten, a través de la comunicación mediante UART2 y MQTT, funcionar como un solo elemento), con las necesidades de librerías (_FreeRTOS, Pyrebase, eyed3, PyQt5, pygame, adafruit_ssd1306, PIL, busio, serial, etc._) y/o entornos de desarrollo (_AVR, Arduino_), incluyendo sus periféricos (Pantalla OLED, sensores de proximidad, sensores de choque y un teclado matricial), los resultados a los que llegamos con el fin de cumplir con los requisitos de este dispositivo interconectado entre microcontroladores son:
 
 ### Ensamblado físico del mBot Mega
+A continuación, se muestran algunas fotografías del ensamblado final de componentes que el mBot Mega tuvo que disponer para funcionar adecuadamente, ejecutando así lo solicitado para la actividad, más detalles de las conexiones de GPIO entre microcontroladores y actuadores se relataron previamente en la sección de desarrollo.
 
 ### Movimiento del robot por FreeRTOS y mBOT
 **Código desarrollado**
@@ -47,4 +48,4 @@ Adicionalmente, hemos comprendido mejor los protocolos de comunicación y la imp
 En resumen, este proyecto nos ha permitido ampliar nuestros conocimientos en el desarrollo físico y digital, brindándonos experiencia práctica en el manejo de componentes, protocolos de comunicación, servicios en la nube y la creación de interfaces interactivas.
 
 ![Lateral_mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/0b6cc011-753f-4b8e-8fa3-5e851c83e97c)
-_Figura X. Vista lateral del mBot con sus componentes (Power bank, ESP32, display)_
+_Figura X. Vista lateral del mBot con sus componentes (Power bank, ESP32, teclado matricial)_
