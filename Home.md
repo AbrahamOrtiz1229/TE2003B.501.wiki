@@ -51,12 +51,15 @@ Adjuntamos un fragmento de video donde podemos apreciar la transmisión y recepc
 ### Reproducción y control del mBot mediante Raspberry 
 **Código desarrollado**
 
+_Código diseñado_
+
+_Ventana, Acceso directo de la interfaz diseñada_
+
 Puedes acceder al código completo del entorno diseñado para la Raspberry y descargarlo junto a los elementos necesarios para su funcionamiento, dando clic al siguiente hipervínculo: 
 
 **Demostración de funcionamiento**
 
-_Código diseñado_
-_Ventana, Acceso directo de la interfaz diseñada_
+
 
 ## CONCLUSIÓN
 Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos combinados al ámbito digital donde la comunicación MQTT, UART2 e I2C para establecer comunicación entre microcontroladores y actuadores.
