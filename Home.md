@@ -10,7 +10,7 @@ A todo lo anterior se le agrega la necesidad de trabajar en diferentes entornos 
 ## DESARROLLO
 
 ## RESULTADOS
-Contemplando lo anterior en el desarrollo particular para cada uno de los microcontroladores, con las necesidades de librerías y/o entornos de desarrollo, incluyendo sus periféricos, los resultados a los que llegamos con el fin de cumplir con los requisitos de este dispositivo interconectado entre microcontroladores son:
+Contemplando lo anterior en el desarrollo particular para cada uno de los microcontroladores (entendiendo que cada uno de ellos contempla funciones particulares y únicas del sistema, pero que, en conjunto, permiten, a través de la comunicación mediante UART2 y MQTT, funcionar como un solo elemento), con las necesidades de librerías (FreeRTOS, Pyrebase, eyed3, PyQt5, pygame, entre otros) y/o entornos de desarrollo (AVR, Arduino), incluyendo sus periféricos (Pantalla OLED, sensores de proximidad, sensores de choque y un teclado matricial), los resultados a los que llegamos con el fin de cumplir con los requisitos de este dispositivo interconectado entre microcontroladores son:
 
 ## CONCLUSIÓN
 Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos combinados al ámbito digital donde la comunicación MQTT, UART2 e I2C para establecer comunicación entre microcontroladores y actuadores.
