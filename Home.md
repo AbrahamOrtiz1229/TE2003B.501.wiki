@@ -32,8 +32,10 @@ _Figura . Diferentes vistas del mBot_
 Puedes acceder al código completo del mBot Mega descargarlo junto a los elementos necesarios para su funcionamiento (carpeta src) dando clic al siguiente hipervínculo: [FreeRTOS y mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/FreRTOSBOT).
 
 **Demostración de funcionamiento**
+Adjuntamos un fragmento de video donde podemos apreciar el movimiento del mBot en conjunto con la transmisión de datos desde la Raspberry, pasando por el ESP32, hasta el Arduino MEGA.
 
-https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/fe8bc220-204c-4535-858d-a13d112cf295
+https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/b6af3c43-0eb6-4b7b-afa7-e894d9661eea
+
 
 ### Recepción y transmisión de datos por Firebase y ESP32
 **Código desarrollado**
