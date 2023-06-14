@@ -22,18 +22,21 @@ A continuación, se muestran algunas fotografías del ensamblado final de compon
 
 ### Movimiento del robot por FreeRTOS y mBot
 **Código desarrollado**
+
 Puedes acceder al código completo del mBot Mega descargarlo junto a los elementos necesarios para su funcionamiento (carpeta src) dando clic al siguiente hipervínculo: [FreeRTOS y mBot](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/FreRTOSBOT).
 
 **Demostración de funcionamiento**
 
 ### Recepción y transmisión de datos por Firebase y ESP32
 **Código desarrollado**
+
 Puedes acceder al código completo del ESP32 con Firebase y descargarlo dando clic al siguiente hipervínculo: [ESP32 y Firebase](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/c%C3%B3digoEsp32)
 
 **Demostración de funcionamiento**
 
 ### Reproducción y control del mBot mediante Raspberry 
 **Código desarrollado**
+
 Puedes acceder al código completo del entorno diseñado para la Raspberry y descargarlo junto a los elementos necesarios para su funcionamiento, dando clic al siguiente hipervínculo: 
 
 **Demostración de funcionamiento**
