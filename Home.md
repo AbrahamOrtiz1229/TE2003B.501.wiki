@@ -33,6 +33,8 @@ Puedes acceder al código completo del mBot Mega descargarlo junto a los element
 
 **Demostración de funcionamiento**
 
+https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/fe8bc220-204c-4535-858d-a13d112cf295
+
 ### Recepción y transmisión de datos por Firebase y ESP32
 **Código desarrollado**
 
