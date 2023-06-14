@@ -46,6 +46,7 @@ https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/b6af3c43-0eb6-4
 Puedes acceder al código completo del ESP32 con Firebase y descargarlo dando clic al siguiente hipervínculo: [ESP32 y Firebase](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/c%C3%B3digoEsp32)
 
 **Demostración de funcionamiento**
+Adjuntamos un fragmento de video donde podemos apreciar la transmisión y recepción de datos por el ESP32 que llegan al Firebase para ser recuperados por los diferentes microcontroladores.
 
 ### Reproducción y control del mBot mediante Raspberry 
 **Código desarrollado**
@@ -53,6 +54,9 @@ Puedes acceder al código completo del ESP32 con Firebase y descargarlo dando cl
 Puedes acceder al código completo del entorno diseñado para la Raspberry y descargarlo junto a los elementos necesarios para su funcionamiento, dando clic al siguiente hipervínculo: 
 
 **Demostración de funcionamiento**
+
+_Código diseñado_
+_Ventana, Acceso directo de la interfaz diseñada_
 
 ## CONCLUSIÓN
 Al combinar componentes físicos como sensores, un teclado matricial, una pantalla OLED y el mBot Mega con microcontroladores como Arduino MEGA 2560, ESP32 y Raspberry Pi 4, hemos adquirido experiencia en el desarrollo de sistemas integrados complejos combinados al ámbito digital donde la comunicación MQTT, UART2 e I2C para establecer comunicación entre microcontroladores y actuadores.
