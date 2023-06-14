@@ -69,9 +69,10 @@ Al combinar componentes físicos como sensores, un teclado matricial, una pantal
 El uso de la librería de FreeRTOS y sus estructuras, tales como tareas y queues para el manejo de las diferentes funciones relacionadas con el manejo y detección de sensores, permite un funcionamiento más pulido, dándole a cada una de ellas un tiempo de lectura que les permite ser consideradas sin que sus valores se pierdan, además, esto permite un mejor manejo de las funciones y/o características propias del dispositivo controlado a distancia.
 
 Así mismo, el uso de Firebase y con ello los elementos abordados en IoT ha sido fundamental para la transmisión y recepción de datos entre dispositivos no conectados mediante cables (y/o con protocolos de comunicación) permitiendo la sincronización entre:
- - el **ESP32**, el receptor principal entre ambos microcontroladores, encargado de transmitir y recibir los valores de movimiento al mBot, además de los valores de sensores y, por tanto, de música para la Raspberry Pi 4, ejecutando las acciones correspondientes a dichos valores o elementos transmitidos o recibidos; la Raspberry Pi 4;...
+ - el **ESP32**, el receptor principal entre ambos microcontroladores, encargado de transmitir y recibir los valores de movimiento al mBot, además de los valores de sensores y, por tanto, de música para la Raspberry Pi 4, ejecutando las acciones correspondientes a dichos valores o elementos transmitidos o recibidos;...
 - el **mBot (Atmega2560)** recupera los valores transmitidos de movimiento enviados por la Raspberry Pi al ESP32 y transmite aquellos detectados por la detección de los sensores (de colisión y de presencia), 
 - y la **Raspberry Pi 4**, quien recibe los valores que cambian y reproducen las canciones almacenadas en la SD y transmite los valores de movimiento.
+
 Lo anterior, refuerza lo adquirido en las materias previas a esta y le da nuevas aplicaciones planteadas hasta la fecha.
 
 Adicionalmente, hemos comprendido mejor los protocolos de comunicación y la importancia para comunicarse entre diferentes microcontroladores y periféricos, al igual la creación de interfaces haciendo uso de Python fue algo que resulto interesante.
