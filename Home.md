@@ -25,6 +25,7 @@ _Figura . Diferentes vistas del mBot_
 
 ### Movimiento del robot por FreeRTOS y mBot
 **Código desarrollado**
+
 ![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/5c8f31ac-8332-4ccd-bc8e-23c7f75f4190)
 
 
@@ -34,6 +35,8 @@ Puedes acceder al código completo del mBot Mega descargarlo junto a los element
 
 ### Recepción y transmisión de datos por Firebase y ESP32
 **Código desarrollado**
+
+![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/be54aa88-3af5-4b57-872c-56bda359c81b)
 
 Puedes acceder al código completo del ESP32 con Firebase y descargarlo dando clic al siguiente hipervínculo: [ESP32 y Firebase](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/c%C3%B3digoEsp32)
 
