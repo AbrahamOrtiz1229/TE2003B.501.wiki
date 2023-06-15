@@ -53,6 +53,9 @@ Adjuntamos un fragmento de video donde podemos apreciar la transmisión y recepc
 
 _Código diseñado_
 
+![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/66c6b423-ac45-4c34-bd73-24279900f820)
+
+
 _Ventana, Acceso directo de la interfaz diseñada_
 
 ![control_del_robot](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/32e75e47-fafa-4e01-b150-64a7aef35976)
