@@ -76,7 +76,9 @@ Puedes acceder al código completo del entorno diseñado para la Raspberry y des
 **Demostración de funcionamiento**
 
 Adjuntamos un fragmento de video donde podemos apreciar la reproducción de música y el cambio en la OLED.
-https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/160e5768-7c2c-4436-b665-7b34e10a1667
+
+https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/1075b780-0f7a-469f-b931-f1e18a9f0fe0
+
 
 
 ## CONCLUSIÓN
