@@ -52,6 +52,9 @@ Adjuntamos un fragmento de video donde podemos apreciar la transmisión y recepc
 ### Reproducción y control del mBot mediante Raspberry 
 **Código desarrollado**
 
+https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/b7ac8468-69e1-4770-964c-fb836caa4609
+
+
 _Código diseñado_
 
 ![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/66c6b423-ac45-4c34-bd73-24279900f820)
