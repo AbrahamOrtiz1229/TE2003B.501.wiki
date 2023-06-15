@@ -17,7 +17,7 @@ Para poder crear el código del mBot se deben entender diferentes conceptos. Lo 
 ### ESP32: Desarrollo
 
 Para el funcionamiento del ESP32 como el núcleo central para la transmisión y recepción de datos, fue necesario recuperar elementos vistos previamente en el bloque de _Implementación de Internet de las Cosas_, principalmente códigos previamente empleados para el mismo microcontrolador para recuperar y actualizar datos a un base de datos en línea, lo cual nos lleva al primer paso para este elemento. Se puede checar la sección de [como hacer una base de datos.](https://github.com/AbrahamOrtiz1229/TE2003B.501/wiki/Creaci%C3%B3n-base-de-datos).
-Ya teniendo la base de datos lo único que se debe de tener en cuenta es que se necesitan las librerias del ESP32 para el correcto funcionamiento de este código. Puedes checar los pasos en 
+Ya teniendo la base de datos lo único que se debe de tener en cuenta es que se necesitan las librerias del ESP32 para el correcto funcionamiento de este código. Puedes checar los pasos para [instalar las librerias.](https://github.com/AbrahamOrtiz1229/TE2003B.501/wiki/Descargar-librer%C3%ADas-para-el-ESP32).
 Teniendo estos dos aspectos ya solo se tendrá que modifcar el apikey de su respectiva base de datos y los datos de la red a la que se tengan que conectar.
 
 
