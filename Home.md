@@ -17,6 +17,8 @@ Para el funcionamiento del ESP32 como el núcleo central para la transmisión y 
 
 **Creación de una base de datos en línea**
 
+Aunque en línea existen diferentes 
+
 
 ### Raspberry Pi 4: Desarrollo
 
