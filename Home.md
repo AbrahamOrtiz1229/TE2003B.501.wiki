@@ -13,11 +13,7 @@ Partiendo de los requerimientos señalados para esta actividad, a continuación,
 ### mBot Mega: Desarrollo
 ### ESP32: Desarrollo
 
-Para el funcionamiento del ESP32 como el núcleo central para la transmisión y recepción de datos, fue necesario recuperar elementos vistos previamente en el bloque de _Implementación de Internet de las Cosas_, principalmente códigos previamente empleados para el mismo microcontrolador para recuperar y actualizar datos a un base de datos en línea, lo cual nos lleva al primer paso para este elemento.
-
-**Creación de una base de datos en línea**
-
-Aunque en línea existen diferentes 
+Para el funcionamiento del ESP32 como el núcleo central para la transmisión y recepción de datos, fue necesario recuperar elementos vistos previamente en el bloque de _Implementación de Internet de las Cosas_, principalmente códigos previamente empleados para el mismo microcontrolador para recuperar y actualizar datos a un base de datos en línea, lo cual nos lleva al primer paso para este elemento. Se puede checar la sección de [Como hacer una base de datos.]()
 
 
 ### Raspberry Pi 4: Desarrollo
