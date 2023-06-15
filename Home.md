@@ -46,6 +46,7 @@ https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/b6af3c43-0eb6-4
 Puedes acceder al código completo del ESP32 con Firebase y descargarlo dando clic al siguiente hipervínculo: [ESP32 y Firebase](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/d41190750caaee2631169a61b02409208c83828e/c%C3%B3digoEsp32)
 
 **Demostración de funcionamiento**
+
 Adjuntamos un fragmento de video donde podemos apreciar la transmisión y recepción de datos por el ESP32 que llegan al Firebase para ser recuperados por los diferentes microcontroladores.
 
 ### Reproducción y control del mBot mediante Raspberry 
@@ -71,6 +72,7 @@ Puedes acceder al código completo del entorno diseñado para la Raspberry y des
 
 **Demostración de funcionamiento**
 
+Adjuntamos un fragmento de video donde podemos apreciar la reproducción de música y el cambio en la OLED.
 https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/160e5768-7c2c-4436-b665-7b34e10a1667
 
 
