@@ -60,6 +60,12 @@ _Ventana, Acceso directo de la interfaz diseñada_
 
 ![control_del_robot](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/32e75e47-fafa-4e01-b150-64a7aef35976)
 
+_Conexiones de la OLED_
+
+![image](https://github.com/AbrahamOrtiz1229/TE2003B.501/assets/114626804/982e4a02-5f99-4a7c-805a-3245d3711b68)
+
+Para conocer un poco más del protocolo y conexiones con la pantalla OLED, visita la actividad [2. Raspberry y I2C](https://github.com/AbrahamOrtiz1229/TE2003B.501/wiki/2.-Raspberry-y-I2C) en este repositorio.
+
 
 Puedes acceder al código completo del entorno diseñado para la Raspberry y descargarlo junto a los elementos necesarios para su funcionamiento, dando clic al siguiente hipervínculo: [Interfaz Raspberry](https://github.com/AbrahamOrtiz1229/TE2003B.501/tree/75e0e0eb1f19d7598821c3364d6bdc55661aa05e/juego_raspberry)
 
