@@ -13,13 +13,14 @@ Partiendo de los requerimientos señalados para esta actividad, a continuación,
 ### mBot Mega: Desarrollo
 
 Para poder crear el código del mBot se deben entender diferentes conceptos. Lo primero que se debe de entender es programación orientada objetos porque es lo que se usará para detectar los sensores de proximidad y de colisión, esto es porque ya se tiene una carpeta en lenguaje C ya programa para que pueda detectar los sensores de una manera eficiente. De la misma manera lo que se debe de entender claramente es lenguaje C porque es el lenguaje utilizado en este caso. Por último lo que se debe de comprender es FreeRtos porque se ha utilizado para que el robot pueda compartir diferentes tareas con diversas funciones. Algo que se debe de tomar en cuenta para realizar el programa es que son muy importantes los delays que se le ponen a las tareas para que esten coordinadas las tareas entre sí y funcione de manera óptima. De la misma manera hay que tomar en cuenta la comunicación serial. En este caso se ha usado la Uart 2 de la tarjeta por lo tanto se debe de conectar a este puerto el ESP32, si es que se quiere cambiar el serial se deberan de modificar los registros de activación de registro UART.
+Al final lo que se quiere del robot es que se mueva depende de lo que se le mande en el UART2 y de la misma manera que mande a serial si es que chocó o detectó algo.
 
 ### ESP32: Desarrollo
 
 Para el funcionamiento del ESP32 como el núcleo central para la transmisión y recepción de datos, fue necesario recuperar elementos vistos previamente en el bloque de _Implementación de Internet de las Cosas_, principalmente códigos previamente empleados para el mismo microcontrolador para recuperar y actualizar datos a un base de datos en línea, lo cual nos lleva al primer paso para este elemento. Se puede checar la sección de [como hacer una base de datos.](https://github.com/AbrahamOrtiz1229/TE2003B.501/wiki/Creaci%C3%B3n-base-de-datos).
 Ya teniendo la base de datos lo único que se debe de tener en cuenta es que se necesitan las librerias del ESP32 para el correcto funcionamiento de este código. Puedes checar los pasos para [instalar las librerias.](https://github.com/AbrahamOrtiz1229/TE2003B.501/wiki/Descargar-librer%C3%ADas-para-el-ESP32).
 Teniendo estos dos aspectos ya solo se tendrá que modifcar el apikey de su respectiva base de datos y los datos de la red a la que se tengan que conectar.
-
+Lo que se quiere al final del esp32 es que lea de la base de datos el movimiento del robot y que lo mando por UART de la misma manera que reciba de uart si es que choco o no el robot y modificar el número de la cancón dependiendo que haya pasado.
 
 ### Raspberry Pi 4: Desarrollo
 
