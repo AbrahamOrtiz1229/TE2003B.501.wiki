@@ -11,6 +11,9 @@ A todo lo anterior se le agrega la necesidad de trabajar en diferentes entornos 
 Partiendo de los requerimientos señalados para esta actividad, a continuación, se redactan los elementos que fueron necesarios para desarrollar el funcionamiento de cada microcontrolador con sus funciones específicas, incluyendo conceptos, necesidades específicas de cada entorno y particularidades presentadas durante su realización, cada una de ellas se aborda por separado para su entendimiento, aunque, en un todo, todas trabajan en conjunto.
 
 ### mBot Mega: Desarrollo
+
+Para poder crear el código del mBot se deben entender diferentes conceptos. Lo primero que se debe de entender es programación orientada objetos porque es lo que se usará para detectar los sensores de proximidad y de colisión, esto es porque ya se tiene una carpeta en lenguaje C ya programa para que pueda detectar los sensores de una manera eficiente. De la misma manera lo que se debe de entender claramente es lenguaje C porque es el lenguaje utilizado en este caso. Por último lo que se debe de comprender es FreeRtos porque se ha utilizado para que el robot pueda compartir diferentes tareas con diversas funciones.
+
 ### ESP32: Desarrollo
 
 Para el funcionamiento del ESP32 como el núcleo central para la transmisión y recepción de datos, fue necesario recuperar elementos vistos previamente en el bloque de _Implementación de Internet de las Cosas_, principalmente códigos previamente empleados para el mismo microcontrolador para recuperar y actualizar datos a un base de datos en línea, lo cual nos lleva al primer paso para este elemento. Se puede checar la sección de [como hacer una base de datos.](https://github.com/AbrahamOrtiz1229/TE2003B.501/wiki/Creaci%C3%B3n-base-de-datos).
